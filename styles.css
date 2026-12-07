@@ -1,197 +1,120 @@
-/* ==========================================================
-   BASE + HEADER + HERO
-   Regra: só entra variável aqui quando alguém usar ela.
-   ========================================================== */
-
-/* ===== Variáveis ===== */
-:root {
-  --color-bg: #f4f7fb;
-  --color-surface: #ffffff;
-  --color-primary: #2563eb;
-  --color-primary-dark: #1d4ed8;
-  --color-text: #1f2937;
-  --color-muted: #6b7280;
-  --color-border: #e5e7eb;
-
-  --spacing-3: 1rem;
-  --spacing-4: 1.5rem;
-
-  --container-width: 1100px;
-}
-
-/* ===== Reset básico ===== */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 5rem; /* header sticky não cobre o título da seção */
-}
-
 body {
   margin: 0;
-  font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
-  background: var(--color-bg);
-  color: var(--color-text);
   line-height: 1.6;
+  font-family: system-ui, sans-serif;
+  background: #f4f7fb;
+  color: #000000;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-a:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 3px;
-}
-
-/* ===== Container (largura máxima + centralizado) ===== */
 .container {
-  width: min(100% - 2rem, var(--container-width));
+  width: min(100% - 2rem, 1100px);
   margin-inline: auto;
 }
 
-/* ===== Header ===== */
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .site-header__inner {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  gap: var(--spacing-4);
+  align-items: center;
   min-height: 72px;
-}
-
-.site-brand {
-  margin: 0;
-  font-size: 1.2rem;
-  font-weight: 700;
 }
 
 .site-nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--spacing-4);
+  gap: 1.5rem;
 }
 
 .site-nav__link {
-  color: var(--color-muted);
-  transition: color 0.2s ease;
+  color: #6b7280;
+  text-decoration: none;
 }
 
-.site-nav__link:hover,
-.site-nav__link:focus-visible {
-  color: var(--color-primary);
+.site-nav__link:hover {
+  color: #2563eb;
 }
 
-/* ===== Hero ===== */
 .hero {
   padding: 4rem 0;
 }
 
 .hero__content {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-  gap: 3rem;
+  display: flex;
   align-items: center;
+  gap: 3rem;
+  flex-direction: row-reverse;
+}
+
+.hero__text {
+  flex: 1;
+}
+
+.hero__photo {
+  width: 320px;
+  max-width: 100%;
+  flex-shrink: 0;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 50%;
 }
 
 .hero__title {
-  margin: 0 0 var(--spacing-3);
-  font-size: clamp(2.3rem, 5vw, 4rem);
+  margin: 0 0 1rem;
+  font-size: 3rem;
   line-height: 1.1;
 }
 
 .hero__description {
-  margin: 0 0 var(--spacing-4);
   max-width: 38rem;
   font-size: 1.1rem;
-  color: var(--color-muted);
+  color: #6b7280;
 }
 
 .hero__actions {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--spacing-3);
+  gap: 1rem;
+  margin-top: 1.5rem;
 }
 
-.hero__photo {
-  width: 100%;
-  max-width: 360px;
-  justify-self: center;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 1rem;
-}
-
-/* ===== Botões ===== */
 .btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-block;
   padding: 0.85rem 1.5rem;
   border: 1px solid transparent;
   border-radius: 999px;
   font-weight: 600;
+  text-decoration: none;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn--primary {
-  background: var(--color-primary);
-  color: #ffffff;
+  background: #2563eb;
+  color: white;
 }
 
-.btn--primary:hover,
-.btn--primary:focus-visible {
-  background: var(--color-primary-dark);
+.btn--primary:hover {
+  background: #1d4ed8;
 }
 
 .btn--secondary {
-  border-color: var(--color-border);
-  color: var(--color-text);
+  border-color: #e5e7eb;
+  color: #1f2937;
 }
 
-.btn--secondary:hover,
-.btn--secondary:focus-visible {
-  border-color: var(--color-primary);
-  color: var(--color-primary);
+.btn--secondary:hover {
+  border-color: #2563eb;
+  color: #2563eb;
 }
 
-/* ===== Celular (as regras de celular ficam todas aqui no final) ===== */
-@media (max-width: 768px) {
-  .site-header__inner {
-    flex-direction: column;
-    min-height: auto;
-    padding: var(--spacing-3) 0;
-  }
+.btn:focus-visible,
+.site-nav__link:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
 
-  .site-nav {
-    justify-content: center;
-  }
-
-  .hero__content {
-    grid-template-columns: 1fr;
-  }
-
-  .hero__photo {
-    max-width: 240px;
-  }
-
-  .hero__actions {
-    flex-direction: column;
-  }
-
-  .hero__actions .btn {
-    width: 100%;
-  }
+.btn--ghost {
+  color: #3775fc;
 }

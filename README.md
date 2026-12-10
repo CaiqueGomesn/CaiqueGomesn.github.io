@@ -47,17 +47,24 @@ CaiqueGomesn.github.io/
 
 ---
 
+
 ## 🚀 Como rodar localmente
 
-```bash
-# 1. Clone o repositório
-git clone https://github.com/CaiqueGomesn/CaiqueGomesn.github.io.git
+Clone o repositório:
 
-# 2. Entre na pasta
+```bash
+git clone https://github.com/CaiqueGomesn/CaiqueGomesn.github.io.git
+```
+
+Entre na pasta:
+
+```bash
 cd CaiqueGomesn.github.io
 ```
 
-Depois abra o `index.html` no navegador. No VS Code, a extensão **Live Server** (botão "Go Live") atualiza a página sozinha a cada alteração.
+Abra o arquivo `index.html` no navegador.
+
+No VS Code, você também pode utilizar a extensão **Live Server** (botão "Go Live") para atualizar a página automaticamente durante o desenvolvimento.
 
 ---
 

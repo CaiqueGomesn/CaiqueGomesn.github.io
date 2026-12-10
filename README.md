@@ -37,11 +37,12 @@ Estou construindo o site aos poucos, em partes, e usando ele como laboratório p
 
 ```
 CaiqueGomesn.github.io/
-├── assets/        # imagens do site
-├── index.html     # página principal
-├── styles.css     # estilos
-├── script.js      # comportamentos
-└── README.md
+├── assets/
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+└── LICENSE
 ```
 
 ---

@@ -1,22 +1,9 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const footerYear = document.querySelector("#current-year");
+html {
+  scroll-behavior: smooth;
+}
 
-  if (footerYear) {
-    footerYear.textContent = new Date().getFullYear();
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
-
-  document.querySelectorAll('a[href^="#"]').forEach((link) => {
-    link.addEventListener("click", (event) => {
-      const targetId = link.getAttribute("href");
-
-      if (!targetId || targetId === "#") return;
-
-      const target = document.querySelector(targetId);
-
-      if (!target) return;
-
-      event.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  });
-});
+}

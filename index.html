@@ -16,7 +16,7 @@
             <p class="site-brand">Caique Gomes</p>
             <nav class="site-nav" aria-label="Navegação principal">
                 <a class="site-nav__link" href="#sobre">Sobre</a>
-                <a class="site-nav__link" href="#rota">A Rota</a>
+                <a class="site-nav__link" href="#experiencia">Experiência</a>
                 <a class="site-nav__link" href="#habilidades">Habilidades</a>
                 <a class="site-nav__link" href="#projetos">Projetos</a>
                 <a class="site-nav__link" href="#contato">Contato</a>
@@ -28,22 +28,23 @@
 
         <!-- ========== HERO ========== -->
         <section class="hero">
-    <div class="container hero__content">
-        <div class="hero__text">
-            <h1 class="hero__title">Caique Gomes</h1>
-            <p class="hero__description">
-                Estudante de Ciência da Computação unindo experiência em logística
-                com foco em dados e automação com Python.
-            </p>
-            <div class="hero__actions">
-    <a class="btn btn--primary" href="#projetos">Ver projetos</a>
-    <a class="btn btn--secondary" href="#contato">Entrar em contato</a>
-    <a class="btn btn--ghost" href="https://github.com/CaiqueGomesn" target="_blank" rel="noopener noreferrer">GitHub</a>
-</div>
-        </div>
-        <img class="hero__photo" src="assets/foto-caique.jpeg" alt="Foto de Caique Gomes" width="360" height="360">
-    </div>
-</section>
+            <div class="container hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">Caique Gomes</h1>
+                    <p class="hero__description">
+                        Estudante de Ciência da Computação unindo experiência em logística
+                        com foco em dados e automação com Python.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+                        <a class="btn btn--secondary" href="#contato">Entrar em contato</a>
+                        <a class="btn btn--ghost" href="https://github.com/CaiqueGomesn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+                <img class="hero__photo" src="assets/foto-caique.jpeg" alt="Foto de Caique Gomes" width="360" height="360">
+            </div>
+        </section>
+
         <!-- ========== SOBRE ========== -->
         <section class="section about" id="sobre">
             <div class="container">
@@ -74,31 +75,47 @@
             </div>
         </section>
 
-        <!-- ========== A ROTA ========== -->
-        <!-- Rascunho com textos tirados do seu "Sobre". Ajuste do seu jeito. -->
-        <section class="section rota" id="rota">
+        <!-- ========== EXPERIÊNCIA ========== -->
+        <section class="section experiencia" id="experiencia">
             <div class="container">
-                <h2 class="section__title">A Rota</h2>
+                <h2 class="section__title">Experiência</h2>
                 <p class="section__subtitle">Da operação à tecnologia, sem sair do mesmo caminho.</p>
 
-                <ol class="rota__etapas">
-                    <li class="rota__etapa">
-                        <h3 class="rota__etapa-titulo">Operação</h3>
-                        <p class="rota__etapa-texto">
-                            Indústria, operador logístico e varejo: mais de 6 anos vendo o fluxo de CD funcionar por dentro.
-                        </p>
+                <ol class="timeline">
+                    <li class="timeline__item">
+                        <h3 class="timeline__empresa">Grupo DPSP (Drogarias Pacheco) <span class="timeline__tag">Atual</span></h3>
+                        <p class="timeline__cargo">Auxiliar de Operações Logísticas</p>
+                        <!-- <p class="timeline__periodo">Mês/Ano – Atual</p> -->
+                        <ul class="timeline__lista">
+                            <li>CD semiautomatizado, com WMS e QMS, em equipe de mais de 147 operadores por turno.</li>
+                            <li>Baixo Giro: separação com coletor RF direto no WMS.</li>
+                            <li>Semi-Automação: esteira que indica endereço e quantidade em display digital.</li>
+                            <li>Apoio na expedição e conferência de produtos devolvidos (validade/FEFO).</li>
+                        </ul>
                     </li>
-                    <li class="rota__etapa">
-                        <h3 class="rota__etapa-titulo">Dados</h3>
-                        <p class="rota__etapa-texto">
-                            WMS e QMS no dia a dia, e dado virando decisão em tempo real dentro do CD.
-                        </p>
+
+                    <li class="timeline__item">
+                        <h3 class="timeline__empresa">DHL — operação do cliente Mercado Livre</h3>
+                        <p class="timeline__cargo">Operações logísticas</p>
+                        <!-- <p class="timeline__periodo">Mês/Ano – Mês/Ano</p> -->
+                        <ul class="timeline__lista">
+                            <li>Operação de fluxo direto: o produto chegava, era separado e saía no mesmo dia, sem estoque.</li>
+                            <li>Uso de WMS, YMS e TMS; transbordo e inventário.</li>
+                            <li>Fechamento de rota: análise física dos insucessos de entrega (avaria, itens suspeitos) antes de encerrar o produto no sistema.</li>
+                            <li>Orientação de novos colaboradores no WMS e no fluxo do CD, e contato direto com líderes de empresas terceirizadas (cerca de 35 pessoas).</li>
+                            <li>Parte do Turno 1 que atingiu a marca de 1 milhão de pacotes expedidos.</li>
+                        </ul>
                     </li>
-                    <li class="rota__etapa">
-                        <h3 class="rota__etapa-titulo">Tecnologia</h3>
-                        <p class="rota__etapa-texto">
-                            Ciência da Computação, Python aplicado a dados de operação, Git e GitHub.
-                        </p>
+
+                    <li class="timeline__item">
+                        <h3 class="timeline__empresa">Coca-Cola Andina</h3>
+                        <p class="timeline__cargo">Auxiliar de Carregamento (atuação como almoxarife)</p>
+                        <!-- <p class="timeline__periodo">Mês/Ano – Mês/Ano</p> -->
+                        <ul class="timeline__lista">
+                            <li>Picking, contagem e conferência de produtos, incluindo itens frágeis.</li>
+                            <li>Movimentação de carga com paleteira manual e elétrica.</li>
+                            <li>Operação com meta mensal de pedidos e foco em agilizar o fluxo.</li>
+                        </ul>
                     </li>
                 </ol>
             </div>

@@ -1,9 +1,19 @@
+:root {
+  --fundo: #f4f7fb;
+  --superficie: #ffffff;
+  --texto: #1f2937;
+  --texto-suave: #4b5563;
+  --borda: #e5e7eb;
+  --destaque: #2563eb;
+  --destaque-escuro: #1d4ed8;
+}
+
 body {
   margin: 0;
   line-height: 1.6;
   font-family: system-ui, sans-serif;
-  background: #f4f7fb;
-  color: #000000;
+  background: var(--fundo);
+  color: var(--texto);
 }
 
 .container {
@@ -11,9 +21,10 @@ body {
   margin-inline: auto;
 }
 
+/* ===== Cabeçalho ===== */
 .site-header {
-  background: white;
-  border-bottom: 1px solid #e5e7eb;
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borda);
 }
 
 .site-header__inner {
@@ -23,20 +34,27 @@ body {
   min-height: 72px;
 }
 
+.site-brand {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
 .site-nav {
   display: flex;
   gap: 1.5rem;
 }
 
 .site-nav__link {
-  color: #6b7280;
+  color: var(--texto-suave);
   text-decoration: none;
 }
 
 .site-nav__link:hover {
-  color: #2563eb;
+  color: var(--destaque);
 }
 
+/* ===== Hero ===== */
 .hero {
   padding: 4rem 0;
 }
@@ -71,7 +89,7 @@ body {
 .hero__description {
   max-width: 38rem;
   font-size: 1.1rem;
-  color: #6b7280;
+  color: var(--texto-suave);
 }
 
 .hero__actions {
@@ -80,6 +98,7 @@ body {
   margin-top: 1.5rem;
 }
 
+/* ===== Botões ===== */
 .btn {
   display: inline-block;
   padding: 0.85rem 1.5rem;
@@ -91,30 +110,141 @@ body {
 }
 
 .btn--primary {
-  background: #2563eb;
+  background: var(--destaque);
   color: white;
 }
 
 .btn--primary:hover {
-  background: #1d4ed8;
+  background: var(--destaque-escuro);
 }
 
 .btn--secondary {
-  border-color: #e5e7eb;
-  color: #1f2937;
+  border-color: var(--borda);
+  color: var(--texto);
 }
 
 .btn--secondary:hover {
-  border-color: #2563eb;
-  color: #2563eb;
+  border-color: var(--destaque);
+  color: var(--destaque);
 }
 
 .btn:focus-visible,
 .site-nav__link:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid var(--destaque);
   outline-offset: 3px;
 }
 
 .btn--ghost {
-  color: #3775fc;
+  color: var(--destaque);
+}
+
+/* ===== Seções (base) ===== */
+.section {
+  padding: 4rem 0;
+}
+
+/* Alterna o fundo: seções pares ficam brancas, as ímpares usam o fundo da página.
+   Se a gente adicionar ou tirar uma seção, a alternância se ajusta sozinha. */
+.section:nth-of-type(even) {
+  background: var(--superficie);
+  border-block: 1px solid var(--borda);
+}
+
+.section__title {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.section__subtitle {
+  margin: 0 0 2rem;
+  font-size: 1.1rem;
+  color: var(--texto-suave);
+}
+
+/* ===== Sobre ===== */
+.about__content {
+  max-width: 65ch;
+  margin-top: 1.5rem;
+}
+
+.about__content p {
+  margin: 0 0 1rem;
+}
+
+.about__highlights {
+  margin: 0 0 1.5rem;
+  padding: 0 0 0 1rem;
+  list-style: none;
+  border-left: 3px solid var(--destaque);
+}
+
+.about__highlights li {
+  margin-bottom: 0.25rem;
+}
+
+/* ===== Experiência (linha do tempo) ===== */
+.timeline {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 2px solid var(--borda);
+  display: grid;
+  gap: 2rem;
+}
+
+.timeline__item {
+  position: relative;
+  max-width: 65ch;
+}
+
+/* Bolinha que marca cada experiência na linha */
+.timeline__item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 7px);
+  top: 0.5rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--destaque);
+}
+
+.timeline__empresa {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.timeline__tag {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--destaque);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--destaque);
+  vertical-align: middle;
+}
+
+.timeline__cargo {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+
+.timeline__periodo {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+}
+
+.timeline__lista {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.timeline__lista li {
+  margin-bottom: 0.35rem;
 }

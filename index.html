@@ -6,119 +6,206 @@
     <title>Caique Gomes | Portfólio</title>
     <meta name="description" content="Portfólio de Caique Gomes, estudante de Ciência da Computação com experiência em logística, focado em dados e automação com Python.">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <p class="brand">Caique Gomes</p>
-            <ul>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#rota">A Rota</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <p class="site-brand">Caique Gomes</p>
+            <nav class="site-nav" aria-label="Navegação principal">
+                <a class="site-nav__link" href="#sobre">Sobre</a>
+                <a class="site-nav__link" href="#experiencia">Experiência</a>
+                <a class="site-nav__link" href="#habilidades">Habilidades</a>
+                <a class="site-nav__link" href="#projetos">Projetos</a>
+                <a class="site-nav__link" href="#contato">Contato</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main class="site-main">
+
+        <!-- ========== HERO ========== -->
         <section class="hero">
-            <h1>Caique Gomes</h1>
-            <p>Estudante de Ciência da Computação unindo experiência em logística com foco em dados e automação com Python.</p>
+            <div class="container hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">Caique Gomes</h1>
+                    <p class="hero__description">
+                        Estudante de Ciência da Computação unindo experiência em logística
+                        com foco em dados e automação com Python.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+                        <a class="btn btn--secondary" href="#contato">Entrar em contato</a>
+                        <a class="btn btn--ghost" href="https://github.com/CaiqueGomesn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+                <img class="hero__photo" src="assets/foto-caique.jpeg" alt="Foto de Caique Gomes" width="360" height="360">
+            </div>
         </section>
 
-        <section id="sobre">
-            <h2>Sobre Mim</h2>
-            <p>
-                6+ anos rodando a operação por dentro: 
-                ✓ Indústria — Coca-Cola Andina 
-                ✓ Varejo — Grupo DPSP 
-                ✓ Operadores logísticos — DHL
-            </p>
-            <p>
-                Hoje atuo no CD da Drogarias Pacheco (Grupo DPSP), numa operação semiautomatizada,
-                trabalhando com WMS e QMS em equipe de mais de 147 operadores por turno. Domino todo
-                o fluxo de CD: Picking, Expedição, Conferência, Decantação, Transbordo, Romaneio e
-                Acuracidade.
-            </p>
-            <p>
-                Foi vendo dado virar decisão em tempo real dentro do CD que percebi que tecnologia
-                não é um mundo separado do meu — é o que já sustenta a operação que eu rodo todo dia.
-                Por isso entrei em Ciência da Computação: não pra sair da logística, mas pra entender
-                de verdade o que está por trás dos sistemas que já uso, e trazer uma camada analítica
-                pra área que já domino.
-            </p>
+        <!-- ========== SOBRE ========== -->
+        <section class="section about" id="sobre">
+            <div class="container">
+                <h2 class="section__title">Sobre mim</h2>
+
+                <div class="about__content">
+                    <p>6+ anos rodando a operação por dentro:</p>
+                    <ul class="about__highlights">
+                        <li>Indústria — Coca-Cola Andina</li>
+                        <li>Varejo — Grupo DPSP</li>
+                        <li>Operadores logísticos — DHL</li>
+                    </ul>
+
+                    <p>
+                        Hoje atuo no CD da Drogarias Pacheco (Grupo DPSP), numa operação semiautomatizada,
+                        trabalhando com WMS e QMS em equipe de mais de 147 operadores por turno. Domino todo
+                        o fluxo de CD: Picking, Expedição, Conferência, Decantação, Transbordo, Romaneio e
+                        Acuracidade.
+                    </p>
+                    <p>
+                        Foi vendo dado virar decisão em tempo real dentro do CD que percebi que tecnologia
+                        não é um mundo separado do meu — é o que já sustenta a operação que eu rodo todo dia.
+                        Por isso entrei em Ciência da Computação: não pra sair da logística, mas pra entender
+                        de verdade o que está por trás dos sistemas que já uso, e trazer uma camada analítica
+                        pra área que já domino.
+                    </p>
+                </div>
+            </div>
         </section>
 
-        <section id="rota">
-            <h2>A Rota</h2>
-            <p>
-                Minha trajetória começou no chão da operação e foi se transformando em uma visão
-                estratégica sobre processos, dados e melhoria contínua. Ao longo dos anos, participei
-                de ambientes industriais, varejistas e logísticos, lidando com WMS, QMS, produtividade,
-                acuracidade e execução em grande escala.
-            </p>
-            <p>
-                Hoje a minha transição é clara: continuar na logística, mas com uma base tecnológica mais
-                forte para interpretar indicadores, automatizar tarefas e criar soluções que realmente
-                ajudem operações reais a tomarem decisões melhores.
-            </p>
+        <!-- ========== EXPERIÊNCIA ========== -->
+        <section class="section experiencia" id="experiencia">
+            <div class="container">
+                <h2 class="section__title">Experiência</h2>
+                <p class="section__subtitle">Da operação à tecnologia, sem sair do mesmo caminho.</p>
+
+                <ol class="timeline">
+                    <li class="timeline__item">
+                        <h3 class="timeline__empresa">Grupo DPSP (Drogarias Pacheco) <span class="timeline__tag">Atual</span></h3>
+                        <p class="timeline__cargo">Auxiliar de Operações Logísticas</p>
+                        <!-- <p class="timeline__periodo">Mês/Ano – Atual</p> -->
+                        <ul class="timeline__lista">
+                            <li>CD semiautomatizado, com WMS e QMS, em equipe de mais de 147 operadores por turno.</li>
+                            <li>Baixo Giro: separação com coletor RF direto no WMS.</li>
+                            <li>Semi-Automação: esteira que indica endereço e quantidade em display digital.</li>
+                            <li>Apoio na expedição e conferência de produtos devolvidos (validade/FEFO).</li>
+                        </ul>
+                    </li>
+
+                    <li class="timeline__item">
+                        <h3 class="timeline__empresa">DHL — operação do cliente Mercado Livre</h3>
+                        <p class="timeline__cargo">Operações logísticas</p>
+                        <!-- <p class="timeline__periodo">Mês/Ano – Mês/Ano</p> -->
+                        <ul class="timeline__lista">
+                            <li>Operação de fluxo direto: o produto chegava, era separado e saía no mesmo dia, sem estoque.</li>
+                            <li>Uso de WMS, YMS e TMS; transbordo e inventário.</li>
+                            <li>Fechamento de rota: análise física dos insucessos de entrega (avaria, itens suspeitos) antes de encerrar o produto no sistema.</li>
+                            <li>Orientação de novos colaboradores no WMS e no fluxo do CD, e contato direto com líderes de empresas terceirizadas (cerca de 35 pessoas).</li>
+                            <li>Parte do Turno 1 que atingiu a marca de 1 milhão de pacotes expedidos.</li>
+                        </ul>
+                    </li>
+
+                    <li class="timeline__item">
+                        <h3 class="timeline__empresa">Coca-Cola Andina</h3>
+                        <p class="timeline__cargo">Auxiliar de Carregamento (atuação como almoxarife)</p>
+                        <!-- <p class="timeline__periodo">Mês/Ano – Mês/Ano</p> -->
+                        <ul class="timeline__lista">
+                            <li>Picking, contagem e conferência de produtos, incluindo itens frágeis.</li>
+                            <li>Movimentação de carga com paleteira manual e elétrica.</li>
+                            <li>Operação com meta mensal de pedidos e foco em agilizar o fluxo.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
         </section>
 
-        <section id="habilidades">
-            <h2>Habilidades</h2>
-            <h3>Operação e Logística</h3>
-            <ul>
-                <li>Picking, Expedição, Conferência, Decantação, Transbordo, Romaneio e Acuracidade</li>
-                <li>Sistemas WMS e QMS</li>
-                <li>Coletor RF e operações semiautomatizadas</li>
-                <li>Gestão de equipe em operações de grande porte (147+ operadores/turno)</li>
-            </ul>
-            <h3>Tecnologia e Dados</h3>
-            <ul>
-                <li>Excel BASICO </li>
-                <li>Python aplicado a dados de operação (em desenvolvimento)</li>
-                <li>HTML5 semântico e CSS</li>
-                <li>Git e GitHub</li>
-            </ul>
+        <!-- ========== HABILIDADES ========== -->
+        <section class="section skills" id="habilidades">
+            <div class="container">
+                <h2 class="section__title">Habilidades</h2>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <h3 class="card__title">Operação e Logística</h3>
+                        <ul class="card__list">
+                            <li>Picking, Expedição, Conferência, Decantação, Transbordo, Romaneio e Acuracidade</li>
+                            <li>Sistemas WMS e QMS</li>
+                            <li>Coletor RF e operações semiautomatizadas</li>
+                            <li>Gestão de equipe em operações de grande porte (147+ operadores/turno)</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Tecnologia e Dados</h3>
+                        <ul class="card__list">
+                            <li>Excel básico e Power Query</li>
+                            <li>Python aplicado a dados de operação (em desenvolvimento)</li>
+                            <li>HTML5 semântico e CSS</li>
+                            <li>Git e GitHub</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section id="projetos">
-            <h2>Projetos</h2>
-            <article>
-                <h3>Painel de Candidaturas</h3>
-                <p>
-                    CLI em Python para rastrear candidaturas a vagas de forma organizada — CRUD completo
-                    com exportação para CSV. Sucessor direto de um projeto anterior de automação, reconstruído
-                    de forma legítima após identificar riscos de violação de termos de serviço na abordagem original.
-                </p>
-                <a href="https://github.com/CaiqueGomesn/painel-candidaturas" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-            </article>
-            <article>
-                <h3>Job Bot Selenium <em>(arquivado)</em></h3>
-                <p>
-                    Prova de conceito de automação de busca e candidatura a vagas (Selenium + Streamlit).
-                    Interrompido conscientemente após identificar bloqueios de anti-bot e risco real de violação
-                    de ToS — decisão que deu origem ao Painel de Candidaturas.
-                </p>
-                <a href="https://github.com/CaiqueGomesn/job-bot-selenium" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-            </article>
+        <!-- ========== PROJETOS ========== -->
+        <section class="section projects" id="projetos">
+            <div class="container">
+                <h2 class="section__title">Projetos</h2>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-card__body">
+                            <p class="project-card__meta">Ativo</p>
+                            <h3 class="project-card__title">Painel de Candidaturas</h3>
+                            <p class="project-card__description">
+                                CLI em Python para rastrear candidaturas a vagas de forma organizada — CRUD completo
+                                com exportação para CSV. Sucessor direto de um projeto anterior de automação, reconstruído
+                                de forma legítima após identificar riscos de violação de termos de serviço na abordagem original.
+                            </p>
+                            <a class="project-card__link" href="https://github.com/CaiqueGomesn/painel-candidaturas" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card__body">
+                            <p class="project-card__meta">Arquivado</p>
+                            <h3 class="project-card__title">Job Bot Selenium</h3>
+                            <p class="project-card__description">
+                                Prova de conceito de automação de busca e candidatura a vagas (Selenium + Streamlit).
+                                Interrompido conscientemente após identificar bloqueios de anti-bot e risco real de violação
+                                de ToS — decisão que deu origem ao Painel de Candidaturas.
+                            </p>
+                            <a class="project-card__link" href="https://github.com/CaiqueGomesn/job-bot-selenium" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section id="contato">
-            <h2>Contato</h2>
-            <ul>
-                <li><a href="mailto:caiquegomesn@gmail.com">Email</a></li>
-                <li><a href="https://github.com/CaiqueGomesn" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/caiquegomes" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            </ul>
+        <!-- ========== CONTATO ========== -->
+        <section class="section contact" id="contato">
+            <div class="container">
+                <h2 class="section__title">Contato</h2>
+
+                <ul class="contact__list">
+                    <li class="contact__item"><a class="contact__link" href="mailto:caiquegomesn@gmail.com">Email</a></li>
+                    <li class="contact__item"><a class="contact__link" href="https://github.com/CaiqueGomesn" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li class="contact__item"><a class="contact__link" href="https://www.linkedin.com/in/caiquegomes" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
         </section>
+
     </main>
 
-    <footer>
-        <p>© <span id="current-year"></span> Caique Gomes</p>
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <p class="site-footer__text">© <span id="current-year">2026</span> Caique Gomes</p>
+        </div>
     </footer>
 
-    <script src="script.js"></script>
 </body>
 </html>

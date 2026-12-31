@@ -1,9 +1,1 @@
-html {
-  scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
+document.getElementById('current-year').textContent = new Date().getFullYear();

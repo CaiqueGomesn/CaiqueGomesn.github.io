@@ -248,3 +248,189 @@ body {
 .timeline__lista li {
   margin-bottom: 0.35rem;
 }
+
+/* =========================================================
+   PARTE 1 — Habilidades
+   ========================================================= */
+.card-grid,
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  padding: 1.5rem;
+  background: var(--fundo);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+}
+
+.card__title {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+.card__list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--texto-suave);
+}
+
+.card__list li {
+  margin-bottom: 0.4rem;
+}
+
+/* =========================================================
+   PARTE 2 — Projetos
+   ========================================================= */
+.project-card {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  transition: border-color 0.2s ease;
+}
+
+.project-card:hover {
+  border-color: var(--destaque);
+}
+
+.project-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 1.5rem;
+}
+
+.project-card__meta {
+  margin: 0 0 0.75rem;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+
+.project-card__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.project-card__description {
+  margin: 0 0 1.25rem;
+  color: var(--texto-suave);
+}
+
+.project-card__link {
+  margin-top: auto; /* gruda o link no pé do card */
+  font-weight: 600;
+  color: var(--destaque);
+}
+
+/* =========================================================
+   PARTE 3 — Contato
+   ========================================================= */
+.contact__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact__link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: var(--fundo);
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  color: var(--texto);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact__link:hover {
+  border-color: var(--destaque);
+  color: var(--destaque);
+}
+
+.contact__link:focus-visible,
+.project-card__link:focus-visible {
+  outline: 2px solid var(--destaque);
+  outline-offset: 3px;
+}
+
+/* =========================================================
+   PARTE 4 — Rodapé
+   ========================================================= */
+.site-footer {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--borda);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.site-footer__text {
+  margin: 0;
+}
+
+/* =========================================================
+   PARTE 5 — Rolagem suave e celular
+   ========================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .site-header__inner {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem 0;
+  }
+
+  .site-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .hero {
+    padding: 2.5rem 0;
+  }
+
+  .hero__content {
+    flex-direction: column-reverse; /* foto em cima, texto embaixo */
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .hero__photo {
+    width: 220px;
+  }
+
+  .hero__title {
+    font-size: 2.25rem;
+  }
+
+  .hero__actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+}
